@@ -105,6 +105,12 @@ In pakte deze functie in een `supports` query
 }
 ```
 
+Ik deelde de bron waar ik de scroll animatie vandaan had met iedereen in Teams.
+
+<img width="849" alt="Scherm­afbeelding 2023-12-08 om 13 06 28" src="https://github.com/Stefan-Espant/back-to-static-creative-coding/assets/89298385/b02eb9f4-434b-48e6-8850-45621af5756a">
+
+
+
 ## Testen
 
 Tot slot was ik nog benieuwd hoe goed mijn pagina scoorde, dus voerde ik nog een Lighthouse test uit.
