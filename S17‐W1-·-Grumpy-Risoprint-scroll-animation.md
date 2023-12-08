@@ -118,3 +118,7 @@ Volgens de opdracht was het geen must, maar de bevindingen uit die test zijn wel
 
 <img width="217" alt="Scherm­afbeelding 2023-12-08 om 12 27 06" src="https://github.com/Stefan-Espant/back-to-static-creative-coding/assets/89298385/e1b81837-a219-46c4-b256-c2c2b4c1104e">
 
+## Presentatie Design critique
+> woensdag 6 december 2023 
+
+Afgelopen woensdag presenteerde ik mijn 
