@@ -13,7 +13,14 @@ Vervolgens ben ik op Pinterest inspiratie gaan zoeken over risoprint en misschie
 
 ## Ontwerpen
 
+Na het onderzoeken ben ik gaan ontwerpen. Zo heb ik wat schetsen gemaakt.
 
+
+Ook heb ik een figma ontwerp gebouwd.
+
+<img width="1325" alt="Scherm­afbeelding 2023-12-08 om 11 50 15" src="https://github.com/Stefan-Espant/back-to-static-creative-coding/assets/89298385/130c909e-83b9-4eca-a000-e9ebf28e6107">
+
+[Bekijk het prototype](https://www.figma.com/proto/VAZhSc3c7BV0v56uAOQ79S/2023-s17-creative-coding?page-id=0%3A1&type=design&node-id=19-334&viewport=-60%2C-471%2C0.45&t=VtnCIYTCIQSJfzO0-1&scaling=scale-down&starting-point-node-id=19%3A334)
 
 ## Bouwen
 
