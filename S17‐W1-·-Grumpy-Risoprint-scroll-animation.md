@@ -24,4 +24,26 @@ Ook heb ik een figma ontwerp gebouwd.
 
 ## Bouwen
 
+Voor het bouwen heb ik gebruik gemaakt van diverse practices. 
+Onder anderen:
+* mix-blend-mode
+* scroll animation
+* grain effect 
+
+```css
+.circles div span {
+    animation: linear fade-in-on-enter--fade-out-on-exit;
+    animation-timeline: view();
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    display: block;
+    filter: blur(4px);
+    height: auto;
+    mix-blend-mode: color-burn;
+    position: absolute;
+    transform: translateY();
+    z-index: 10;
+}
+```
+
 ## Testen
