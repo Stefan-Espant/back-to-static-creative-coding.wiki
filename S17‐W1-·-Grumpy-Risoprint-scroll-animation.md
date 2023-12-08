@@ -121,4 +121,8 @@ Volgens de opdracht was het geen must, maar de bevindingen uit die test zijn wel
 ## Presentatie Design critique
 > woensdag 6 december 2023 
 
-Afgelopen woensdag presenteerde ik mijn 
+Afgelopen woensdag presenteerde ik mijn werk. Ik liet ze mijn pinterest verzameling en figma ontwerp zien hoe ik mijn spike omzetten in een ontwerp.
+
+De feedback die ik kreeg legde ik vast.
+
+<img width="1039" alt="Scherm­afbeelding 2023-12-08 om 13 38 25" src="https://github.com/Stefan-Espant/back-to-static-creative-coding/assets/89298385/51f4c938-757f-45e9-ae3b-b86c20ece714">
