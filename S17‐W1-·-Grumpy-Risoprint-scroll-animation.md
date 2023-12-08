@@ -12,6 +12,7 @@ Vervolgens ben ik op Pinterest inspiratie gaan zoeken over risoprint en misschie
 <img width="1352" alt="Scherm­afbeelding 2023-12-08 om 11 41 01" src="https://github.com/Stefan-Espant/back-to-static-creative-coding/assets/89298385/d04e0e73-5c9d-4663-b78a-2568c574a4cd">
 
 ## Ontwerpen
+> maandag 4 december 2023
 
 Na het onderzoeken ben ik gaan ontwerpen. Zo heb ik wat schetsen gemaakt.
 
@@ -23,6 +24,7 @@ Ook heb ik een figma ontwerp gebouwd.
 [Bekijk het prototype](https://www.figma.com/proto/VAZhSc3c7BV0v56uAOQ79S/2023-s17-creative-coding?page-id=0%3A1&type=design&node-id=19-334&viewport=-60%2C-471%2C0.45&t=VtnCIYTCIQSJfzO0-1&scaling=scale-down&starting-point-node-id=19%3A334)
 
 ## Bouwen
+> woensdag 6 december 2023
 
 Voor het bouwen heb ik gebruik gemaakt van diverse practices. 
 Onder anderen:
@@ -112,6 +114,7 @@ Ik deelde de bron waar ik de scroll animatie vandaan had met iedereen in Teams.
 
 
 ## Testen
+> donderdag 7 december 2023
 
 Tot slot was ik nog benieuwd hoe goed mijn pagina scoorde, dus voerde ik nog een Lighthouse test uit.
 Volgens de opdracht was het geen must, maar de bevindingen uit die test zijn wel interessant.
