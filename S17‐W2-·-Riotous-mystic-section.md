@@ -39,7 +39,7 @@ Nadat ik mijn schets had gekozen dook in Figma en werkte ik het verder uit.
 # Bouwen 🏗️
 > dinsdag 12 december 2023
 
-Na het ontwerpen ben ik overgegaan in het bouwen. Voor de vlammen vond ik een codepen die door Three.js & anime.js mogelijk was gemaakt.
+Na het ontwerpen ben ik overgegaan in het bouwen. Voor de vlammen vond ik een codepen die door Three.js mogelijk was gemaakt.
 
 # Feedback van Design Critique 🗣️
 > woensdag 13 december 2023
