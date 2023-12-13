@@ -36,3 +36,8 @@ Nadat ik mijn schets had gekozen dook in Figma en werkte ik het verder uit.
 
 <img width="740" alt="Scherm­afbeelding 2023-12-11 om 16 42 06" src="https://github.com/Stefan-Espant/back-to-static-creative-coding/assets/89298385/9dfd31ea-9ef8-4119-a87b-34f5052bb998">
 
+# Bouwen
+> dinsdag 12 december 2023
+
+Na
+
