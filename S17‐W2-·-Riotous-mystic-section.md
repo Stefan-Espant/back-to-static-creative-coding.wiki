@@ -43,7 +43,7 @@ Na het ontwerpen ben ik overgegaan in het bouwen. Voor de vlammen vond ik een co
 
 [Bekijk de inspiratie](https://codepen.io/janeRivas/pen/xxRoOxa)
 
-## HTML
+## HTML 
 
 De structuur bouwde ik alsvolgt op. Ik zette een section op met daarbinnen twee articles. Eentje voor de titel en de andere voor het formulier om een signup section mogelijk te maken.
 
